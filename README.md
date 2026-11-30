@@ -40,6 +40,10 @@ npm run dev
 
 Open `http://localhost:3000`. The Express + Vite server initializes the 9-table SQLite database (`./data/swasthyaloop.db`) and seeds 14 synthetic patients (`SL-1001` – `SL-1014`), 2 community health workers, and 1 clinician.
 
+### Netlify Frontend Deploy
+
+Netlify installs dependencies with npm using `package-lock.json` and publishes the Vite frontend from `dist`. The deploy does not run the local Express/SQLite API, so features that require `/api` need a separate backend deployment.
+
 ### Python FastAPI + PostgreSQL + Docker Stack
 
 To run the containerized PostgreSQL + FastAPI + React stack:
