@@ -42,7 +42,7 @@ Open `http://localhost:3000`. The Express + Vite server initializes the 9-table 
 
 ### Netlify Frontend Deploy
 
-Netlify installs dependencies with npm using `package-lock.json` and publishes the Vite frontend from `dist`. The deploy does not run the local Express/SQLite API, so features that require `/api` need a separate backend deployment.
+The Netlify build command installs dependencies from `package-lock.json` with `npm ci` before running Vite, so CLI deploy previews also work from a checkout without `node_modules`. Netlify publishes the frontend from `dist`. The deploy does not run the local Express/SQLite API, so features that require `/api` need a separate backend deployment.
 
 ### Python FastAPI + PostgreSQL + Docker Stack
 
